@@ -1,0 +1,9 @@
+travel_log={
+	"France":{"cities_visited":["Paris","lille","rome"],
+	"total_visits":12
+},"germany":{
+		"cities_visited":["berlin","hamburg","stuttgart"],
+		"total_visits":5
+	}
+}
+print(travel_log["germany"]["cities_visited"][2])

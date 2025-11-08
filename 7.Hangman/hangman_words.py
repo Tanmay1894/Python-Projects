@@ -1,0 +1,1 @@
+list = ["hello","morning","trimmer","night","home"]
